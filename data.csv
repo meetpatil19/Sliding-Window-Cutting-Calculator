@@ -1,0 +1,21 @@
+order_id,series,track_type,top_w,bottom_w,left_h,right_h,notes
+NARG-01,18x40,2,45.3125,45.375,42.375,42.375,Nargaon order #1 (2T)
+NARG-02,18x40,3,71.25,71.25,52.125,52.25,Nargaon order #2 (3T)
+NARG-03,18x40,2,45.0625,45.0625,41.125,41.1875,Nargaon order #3 (2T)
+NARG-04,18x40,2,57.4375,57.375,35,34.875,Nargaon order #4 (2T)
+NARG-05,18x40,2,45,45,41.625,41.625,Nargaon order #5 (2T)
+NARG-06,18x40,3,56.25,56.1875,40.3125,41.125,Nargaon order #6 (3T)
+NARG-07,18x40,2,45,45.0625,39.125,39.75,Nargaon order #7 (2T)
+NARG-08,18x40,2,34,33.875,22.8125,23,Nargaon order #8 (R/L noted)
+NARG-09,18x40,2,22.125,22.125,22.25,22.3125,Nargaon order #9
+NARG-10,18x40,2,27.4375,27.1875,21.75,21.3125,Nargaon order #10
+NARG-11,18x40,2,34,34,22.75,22.5,Nargaon order #11
+NARG-L1,18x40,1,22.75,22.75,29.8125,29.8125,Jali + Louvers #1
+NARG-D1,18x40,1,25.875,25.875,81.875,81.875,Door / tall frame #1
+NARG-D2,18x40,1,23.5,23.5,30.375,30.375,Small frame #2
+BOW-01,18x40,2,59.875,59.75,40.1875,41.0625,Blue one way (2T)
+BOW-02,18x40,2,27.3125,27.3125,36,36,Blue one way #1 (qty 2)
+BABA-01,18x40,2,19.9375,20,29.6875,29.5625,Baba order #0
+BABA-02,18x40,2,40.5,40.5,44.75,44.75,Baba order #1
+BABA-03,18x40,2,45.25,45.25,46,46,Baba order #2
+BABA-04,18x40,2,42,42,44.75,44.75,Baba order #3
